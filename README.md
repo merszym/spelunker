@@ -5,6 +5,8 @@ _spelunker_ is a nextflow-based pipeline optimized to classify pre-extracted fam
 
 For each input bam-file, _spelunker_ produces species- and clade-level composition profiles. See the profiles section for available mammalian families. _spelunker_ needs to run for each family separately.
 
+![./assets/pipeline/workflow.png](./assets/pipeline/workflow.png)
+
 ## Output 
 
 [To be done]
